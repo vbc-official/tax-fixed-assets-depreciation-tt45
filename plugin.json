@@ -1,0 +1,17 @@
+{
+  "name": "tax-fixed-assets-depreciation-tt45",
+  "displayName": "Quản lý Tài sản cố định và kiểm soát khung khấu hao hợp lệ thuế",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tax-fixed-assets-depreciation-tt45",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Quản lý Tài sản cố định và kiểm soát khung khấu hao hợp lệ thuế - Quản lý vòng đời Tài sản cố định (TSCĐ) hữu hình và vô hình theo Thông tư 45/2013/TT-BTC | AI Skill Thuế 2026",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill tax-fixed-assets-depreciation-tt45 cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho tax-fixed-assets-depreciation-tt45"
+  ]
+}
